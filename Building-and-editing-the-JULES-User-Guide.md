@@ -1,4 +1,3 @@
-# Building and editing the JULES User Guide
 
 Welcome to the jules-lsm.github.io wiki!
 
