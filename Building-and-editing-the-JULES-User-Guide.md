@@ -42,6 +42,10 @@ cd jules-lsm.github.io.git
   git push
   ```
 
+## Create a pull request
+
+* Create either a PR or, if the changes aren't quite ready for review, a draft PR, see [GitHub: Creating the pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request#creating-the-pull-request
+
 ## Building the JULES User Guide
 
 - For first time users, please create the production environment to build the documentation. From the top level of the repository run:
