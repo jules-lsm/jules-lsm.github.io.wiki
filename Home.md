@@ -7,7 +7,7 @@ The JULES documentation is contained in the [link to source] in this repository.
 
 The JULES User Guide is built using the [Sphinx Documentation Generator](http://sphinx-doc.org/). The documentation is written in plain text files using a markup language called [reStructuredText](http://docutils.sourceforge.net/rst.html). These files are contained in the directory `source` and have the extension `.rst`. Sphinx can take these plain text files and generate both html and pdf documentation from them (complete with cross-referencing links, etc.). Since reStructuredText is a plain text format, your favourite text editor is all you need.
 
-The JULES User Guide uses some custom extensions to reStructuredText to allow it to represent Fortran namelists more effectively - these are [#reStructuredTextExtensions discussed in more detail below]. Other than that, the [Sphinx documentation](http://sphinx-doc.org/contents.html) is an excellent resource.
+The JULES User Guide uses some custom extensions to reStructuredText to allow it to represent Fortran namelists more effectively - these are [discussed in more detail below](#reStructuredText-Extension-for-Fortran-Namelists). Other than that, the [Sphinx documentation](http://sphinx-doc.org/contents.html) is an excellent resource.
 
 ## Checking out a copy of the JULES documentation
 
@@ -78,11 +78,9 @@ cd <path_to>/jules-user-guide-test/doc
      ```
 ## reStructuredText Extension for Fortran Namelists
 
-The JULES User Guide uses a custom extension to reStructuredText to allow a more natural expression of Fortran namelists (see [user_guide/sphinxext/sphinx_nml_domain.py​](https://code.metoffice.gov.uk/trac/jules/browser/doc/trunk/docs/user_guide/sphinxext/sphinx_nml_domain.py) if you are interested in the implementation).
+The JULES User Guide uses a custom extension to reStructuredText to allow a more natural expression of Fortran namelists (see [user_guide/sphinxext/sphinx_nml_domain.py​](user_guide/doc/sphinxext/sphinx_nml_domain.py) if you are interested in the implementation).
 
 ### Documenting namelists
-
-In this section, the file [source:doc/trunk/docs/user_guide/source/namelists/logging.nml.rst logging.nml.rst] can be used as a reference to see examples of the items discussed. This file is responsible for documenting the `LOGGING` namelist in JULES.
 
 To begin documenting a namelist, the directive
 
@@ -112,8 +110,6 @@ Once a namelist has been declared, the members of that namelist are documented u
 
 The white-space (indentation and blank lines) is very important here. The `:permitted:` annotation is optional, and can be omitted if any value is acceptable. If the member has no default value, `:default: None` should be used. The description of the namelist member can contain any valid reStructuredText markup, as long as it is indented correctly.
 
-To see how the `nml:member` directive is rendered, see http://www.jchmr.org/jules/documentation/user_guide/current/namelists/logging.nml.html#LOGGING::log_dir.
-
 The final directive used to document namelists is:
 
 ```
@@ -130,9 +126,9 @@ The final directive used to document namelists is:
 
 `nml:group` is used to group logically related members within a namelist. Any number of members can be contained within it, but they must be indented. Any un-indented members end the group.
 
-For an example of how `nml:group` might be used, see the documentation of `JULES_INPUT_GRID` in [source:doc/trunk/docs/user_guide/source/namelists/model_grid.nml.rst model_grid.nml.rst]. To see how the `nml:group` directive is rendered, see http://www.jchmr.org/jules/documentation/user_guide/current/namelists/model_grid.nml.html#namelist-JULES_INPUT_GRID.
+For an example of how `nml:group` might be used, see the documentation of `JULES_INPUT_GRID` in [model_grid.nml](https://jules-lsm.github.io/latest/namelists/model_grid.nml.html). To see how the `nml:group` directive is rendered, see [JULES_INPUT_GRID namelist members](https://jules-lsm.github.io/latest/namelists/model_grid.nml.html#jules-input-grid-namelist-members).
 
-Note - If you are adding a completely new namelist then the namelist name also needs to be added to the contents page in source/namelists/contents.rst in order for it to be included in the build.
+Note - If you are adding a completely new namelist then the namelist name also needs to be added to the contents page in [source/namelists/contents.rst](user_guide/doc/source/namelists/contents.rst) in order for it to be included in the build.
 
 ### Cross-referencing namelists and namelist members 
 
