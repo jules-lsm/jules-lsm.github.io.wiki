@@ -78,7 +78,7 @@ cd <path_to>/jules-user-guide-test/doc
      ```
 ## reStructuredText Extension for Fortran Namelists
 
-The JULES User Guide uses a custom extension to reStructuredText to allow a more natural expression of Fortran namelists (see [user_guide/sphinxext/sphinx_nml_domain.py​](user_guide/doc/sphinxext/sphinx_nml_domain.py) if you are interested in the implementation).
+The JULES User Guide uses a custom extension to reStructuredText to allow a more natural expression of Fortran namelists (see [user_guide/doc/sphinxext/sphinx_nml_domain.py​](user_guide/doc/sphinxext/sphinx_nml_domain.py) if you are interested in the implementation).
 
 ### Documenting namelists
 
