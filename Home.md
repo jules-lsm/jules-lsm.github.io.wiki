@@ -1,7 +1,7 @@
 
 Welcome to the jules-lsm.github.io wiki!
 
-The JULES documentation is contained in the [link to source] in this repository. This wiki describes how to build the JULES User Guide, and update it to reflect your development.
+The JULES documentation is contained in the [doc project](https://github.com/jules-lsm/jules-lsm.github.io/tree/master/user_guide/doc) of this repository. This wiki describes how to build the JULES User Guide, and update it to reflect your development.
 
 ## Introduction
 
