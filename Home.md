@@ -7,7 +7,7 @@ The JULES documentation is contained in the [doc project](https://github.com/jul
 
 The JULES User Guide is built using the [Sphinx Documentation Generator](http://sphinx-doc.org/). The documentation is written in plain text files using a markup language called [reStructuredText](http://docutils.sourceforge.net/rst.html). These files are contained in the directory `source` and have the extension `.rst`. Sphinx can take these plain text files and generate both html and pdf documentation from them (complete with cross-referencing links, etc.). Since reStructuredText is a plain text format, your favourite text editor is all you need.
 
-The JULES User Guide uses some custom extensions to reStructuredText to allow it to represent Fortran namelists more effectively - these are [discussed in more detail below](#reStructuredText-Extension-for-Fortran-Namelists). Other than that, the [Sphinx documentation](http://sphinx-doc.org/contents.html) is an excellent resource.
+The JULES User Guide uses some custom extensions to reStructuredText to allow it to represent Fortran namelists more effectively - these are [discussed in more detail below](#reStructuredText-Extension-for-Fortran-Namelists). Other than that, the [Sphinx documentation](https://www.sphinx-doc.org/en/master/) is an excellent resource.
 
 ## Checking out a copy of the JULES documentation
 
