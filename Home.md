@@ -54,7 +54,7 @@ cd jules-lsm.github.io.git
 conda env create -f environment.yml
 ```
 
- 1. Activate the enviroment:
+ 1. Activate the environment:
 
 ```
 conda activate jules-user-guide
