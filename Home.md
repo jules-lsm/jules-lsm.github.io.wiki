@@ -61,7 +61,7 @@ conda activate jules-user-guide
 ```
 2. Move to the correct directory:
 ```
-cd <path_to>/jules-user-guide-test/doc
+cd <path_to>/jules-lsm.github.io/user_guide/doc
 ```
 
 3. Run ```make``` to build the documentation:
