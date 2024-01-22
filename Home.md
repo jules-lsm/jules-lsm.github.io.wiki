@@ -15,7 +15,7 @@ First time developers will need to clone the repository before starting work:
 ```
 cd <path_to_where_you_want_to_clone_to> 
 git clone git@github.com:jules-lsm/jules-lsm.github.io.git 
-cd jules-lsm.github.io.git
+cd jules-lsm.github.io
 ```
 
 * Create and checkout a new feature branch:
