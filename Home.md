@@ -27,9 +27,9 @@ cd jules-lsm.github.io
   git push --set-upstream origin <feature_branch_name>
   ```
 
-* Add files to the staging area using the `git add <file_name>` command:
+* Add files to the staging area using the `git add <file_name>` command (to add all changes automatically, use the `git add .` command):
   ```
-  git add <new_file>
+  git add <file_name>
   ```
 
 * Commit all staged changes:
