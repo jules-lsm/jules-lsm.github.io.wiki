@@ -27,7 +27,7 @@ cd jules-lsm.github.io
   git push --set-upstream origin <feature_branch_name>
   ```
 
-* If new files have been created, use the `git add <file_name>` command, then ensure the new files (including the Sphinx sources) are tracked:
+* Add files to the staging area using the `git add <file_name>` command:
   ```
   git add <new_file>
   ```
